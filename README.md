@@ -6,6 +6,10 @@ It's written in BBC BASIC with the fast parts in inline eZ80 assembler. The rule
 
 I've added some colour, a title screen and a tune. Leave the title alone for a bit and the game plays itself.
 
+| Title screen | Demo |
+|---|---|
+| ![Title screen with the score table](images/title.png) | ![Demo game in progress](images/demo.png) |
+
 ## What you need
 
 - An Agon Light 2 with MOS 3.0.2 and Console8 VDP 2.16. That's what I have; I haven't tried other versions.
