@@ -2,7 +2,7 @@
 
 A free game for the Agon Light 2, by Lee Perry, in the style of the 1978 arcade game Space Invaders.
 
-It's written in BBC BASIC with the fast parts in inline eZ80 assembler. The code is my own, not taken from the arcade machine. The rules, timings, difficulty and shapes follow the arcade original as closely as I could get them, so yes, it's meant to be hard!
+It's written in BBC BASIC with the fast parts in inline eZ80 assembler. The rules, timings, difficulty and shapes follow the arcade original as closely as I could get them, so yes, it's meant to be hard!
 
 I've added some colour, a title screen and a tune. Leave the title alone for a bit and the game plays itself.
 
